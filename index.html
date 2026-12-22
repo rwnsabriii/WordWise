@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Synonyms Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Find the perfect word!</h1>
+        <p>Discover synonyms and related terms for any word.</p>
+    </header>
+
+    <main>
+
+        <label for="q">Search</label>
+
+        <div class="search-box">
+            <input
+                type="search"
+                id="q"
+                placeholder="Enter a word to find its synonyms"
+            >
+
+            <button id="go" type="button">Search</button>
+        </div>
+
+        <p id="status" aria-live="polite"></p>
+
+        <section id="results-section" hidden>
+            <div class="results-header">
+                <div>
+                    <h2>Search Results</h2>
+                    <p id="searched-word"></p>
+                </div>
+
+                <span id="result-count"></span>
+            </div>
+
+            <ul id="results"></ul>
+        </section>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
