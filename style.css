@@ -8,8 +8,8 @@ body {
     margin: 0 auto;
     padding: 40px 20px;
     line-height: 1.6;
-    background: #fdf9f3;
-    color: #463723;
+    background: #f8f3fd;
+    color: #312346;
 }
 
 header {
@@ -30,12 +30,12 @@ header:hover {
 h1 {
     font-size: 2.7rem;
     margin: 0 0 10px;
-    color: #5d3e30;
+    color: #312346;
 }
 
 header p {
     margin: 0;
-    color: #5d3e30;
+    color: #312346;
     font-size: 1.05rem;
 }
 
@@ -61,14 +61,14 @@ input {
     flex: 1;
     padding: 12px;
     font-size: 1rem;
-    border: 1px solid #5d3e30;
+    border: 1px solid #312346;
     border-radius: 8px;
     outline: none;
 }
 
 input:focus {
-    border-color: #5d3e30;
-    box-shadow: 0 0 0 3px rgba(90, 73, 44, 0.15);
+    border-color: #312346;
+    box-shadow: 0 0 0 3px rgba(49, 35, 70, 0.15);
 }
 
 button {
@@ -76,7 +76,7 @@ button {
     font-size: 1rem;
     border: none;
     border-radius: 8px;
-    background: #5d3e30;
+    background: #312346;
     color: white;
     cursor: pointer;
     transition: background 0.2s;
@@ -95,7 +95,7 @@ button:disabled {
 
 #status {
     margin-top: 20px;
-    color: #5d3e30;
+    color: #312346;
     font-weight: bold;
 }
 
@@ -118,19 +118,19 @@ button:disabled {
 }
 
 .results-header h2 {
-    color: #5d3e30;
+    color: #312346;
     margin: 0;
     font-size: 1.5rem;
 }
 
 #searched-word {
-    color: #8a7563;
+    color: #7a638a;
     margin: 3px 0 0;
 }
 
 #result-count {
     background: #f3e9dc;
-    color: #5d3e30;
+    color: #312346;
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 0.85rem;
@@ -150,12 +150,12 @@ button:disabled {
 }
 
 #results li {
-    background: #fdf9f3;
-    border: 1px solid #eadfd1;
-    border-left: 5px solid #5d3e30;
+    background: #f8f3fd;
+    border: 1px solid #e0d6e8;
+    border-left: 5px solid #312346;
     border-radius: 10px;
     padding: 16px;
-    color: #463723;
+    color: #312346;
     font-weight: bold;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     transition: transform 0.2s, box-shadow 0.2s;
