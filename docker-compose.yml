@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    container_name: unixproject_web
+    ports:
+      - "8081:80"
+    volumes:
+      - .:/var/www/html
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
