@@ -2,19 +2,22 @@
 
 require_once __DIR__ . '/vendor/autoload.php';
 
-$dotenv = Dotenv\Dotenv::createImmutable(__DIR__, '.env.local');
-$dotenv->load();
-
-$host = $_ENV['DB_HOST'];
-$dbname = $_ENV['DB_NAME'];
-$username = $_ENV['DB_USER'];
-$password = $_ENV['DB_PASS'];
+$host = getenv('DB_HOST');
+$dbname = getenv('DB_NAME');
+$username = getenv('DB_USER');
+$password = getenv('DB_PASS');
+$port = getenv('DB_PORT') ?: '3306';
 
 header('Content-Type: application/json; charset=utf-8');
 
 try {
+
+    if (!$host || !$dbname || !$username || $password === false) {
+        throw new RuntimeException('Missing database environment variables');
+    }
+
     $pdo = new PDO(
-        "mysql:host=$host;port=3306;dbname=$dbname;charset=utf8mb4",
+        "mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4",
         $username,
         $password
     );
@@ -62,7 +65,7 @@ try {
         'items' => $items
     ]);
 
-} catch (PDOException $e) {
+} catch (Throwable $e) {
 
     error_log($e->getMessage());
 
