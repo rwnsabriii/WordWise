@@ -1,4 +1,4 @@
-cat Dockerfile
+
 FROM php:8.5-apache
 
 # Install PHP MySQL extension
