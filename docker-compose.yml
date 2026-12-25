@@ -6,8 +6,12 @@ services:
       - "8081:80"
     volumes:
       - .:/var/www/html
+      - vendor_data:/var/www/html/vendor
     env_file:
       - /home/rawan-sabri/Desktop/unixprojectlocal/.env.local
     extra_hosts:
       - "host.docker.internal:host-gateway"
     restart: unless-stopped
+
+volumes:
+  vendor_data:
